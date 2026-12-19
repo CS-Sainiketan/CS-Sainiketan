@@ -1,46 +1,64 @@
-<h1 align="center">Hi 👋, I'm a Computer Science Student</h1>
+```markdown
+# 👋 Hey, I'm Dhanush!
 
-<h3 align="center">Aspiring Software Developer | Python Learner</h3>
+### 🚀 Aspiring Software Developer | Python Beginner | Tech Enthusiast
 
-<p align="center">
-  Learning to code, building projects and growing every day.
-</p>
+Welcome to my GitHub profile!
+
+I'm passionate about technology, programming, software development
+and exploring the world of Artificial Intelligence.
+
+I'm currently learning Python and building projects to improve
+my programming skills.
 
 ---
 
-### 🚀 About Me
+## 👨‍💻 About Me
 
-- 🎓 Computer Science Engineering Student
-- 🐍 Currently learning Python
+- 🌱 Currently learning Python
 - 💻 Interested in Software Development
-- 🎯 Working towards becoming a Software Developer
-- 📚 Learning through practical projects
-
-### 🛠️ Technologies I'm Learning
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,html,css,git,github,vscode" />
-</p>
-
-### 📊 GitHub Stats
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=CS-Sainiketan&show_icons=true&theme=tokyonight" />
-</p>
-
-### 🌱 My Current Goals
-
-- Learn Python from beginner to advanced.
-- Build real-world projects.
-- Improve problem-solving skills.
-- Contribute to open-source projects.
-
-### 📌 My Projects
-
-Coming soon! Stay tuned.
+- 🤖 Exploring Artificial Intelligence
+- 🚀 Building my first programming projects
+- 🎯 Goal: Become a skilled software developer
 
 ---
 
-<p align="center">
-  <b>Consistency is the key to success. 🚀</b>
+## 🛠️ Languages & Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,vscode" />
 </p>
+
+---
+
+## 📂 My Projects
+
+| Project | Description | Technology |
+|---|---|---|
+| Expense Tracker | Track and manage daily expenses | Python |
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
+
+---
+
+## 🎯 2027 Goals
+
+- [ ] Master Python fundamentals
+- [ ] Learn Web Development
+- [ ] Build 10 Python projects
+- [ ] Learn Data Structures and Algorithms
+- [ ] Explore AI and Machine Learning
+- [ ] Contribute to Open Source
+
+---
+
+### ⭐ Thanks for visiting my profile!
+
+**Keep Learning | Keep Building | Keep Growing**
+```
